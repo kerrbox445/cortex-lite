@@ -140,4 +140,4 @@ Tests use a temporary SQLite file, a stubbed Todoist and a fake LLM provider, so
 
 ## Author
 
-**Anas Sebbar**, community and automation builder. [LinkedIn](https://www.linkedin.com/in/anas-sebbar-b793b7158/)
+**Kerrbox**
