@@ -1,0 +1,13 @@
+{
+  "metrics": [
+    {"key": "sleep", "label": "Sleep (hours)", "min": 0, "max": 14},
+    {"key": "energy", "label": "Energy", "min": 1, "max": 10},
+    {"key": "mood", "label": "Mood", "min": 1, "max": 10}
+  ],
+  "habits": [
+    {"key": "workout", "label": "Workout"},
+    {"key": "reading", "label": "Reading"},
+    {"key": "deep_work", "label": "Deep work block"},
+    {"key": "no_phone_morning", "label": "No phone first hour"}
+  ]
+}
